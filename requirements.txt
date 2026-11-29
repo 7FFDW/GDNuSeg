@@ -1,0 +1,7 @@
+torch>=2.0.0
+numpy>=1.21.0
+opencv-python>=4.5.0
+tqdm>=4.60.0
+Pillow
+scipy
+scikit-learn
